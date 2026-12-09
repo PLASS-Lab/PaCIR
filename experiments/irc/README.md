@@ -1,6 +1,6 @@
 # IRC linkage comparison (Section 5.7 and Supplementary Section S7.6)
 
-Run `python -B revision/irc/verify.py` from the PaCIR repository root. Add `--output irc-results.json` to save every reconstructed cell. No language-model service, source messages, or additional data download is needed.
+Run `python -B experiments/irc/verify.py` from the PaCIR repository root. Add `--output irc-results.json` to save every reconstructed cell. No language-model service, source messages, or additional data download is needed.
 
 The script reads the repository's archived `data/irc.json.gz`. It recomputes risk for each feasible reference and predicted partition using the public matching code and compares each prediction-based verdict to the archived verdict. It then pairs the archived PaCIR output and reference risk by window, cue prefix, and threshold. PaCIR verdicts and the original model's predictions are **archived**; the solver, model inference, and original runtime measurements are not rerun here.
 

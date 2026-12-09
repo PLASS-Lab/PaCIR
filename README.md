@@ -20,9 +20,9 @@ python -B code/verify.py --output ../verification-results.json
 A successful run prints `PASS` and writes the verification results as JSON.
 Use `--core-only` for finite checks or `--records-only` for recorded results.
 
-## Revision experiments
+## Additional experiments
 
-Run `python -B revision/verify.py` for the four additional analyses. The [revision guide](revision/README.md) maps the tables to the code and explains independent reruns, recorded measurements, and CallHome coverage.
+Run `python -B experiments/verify.py` for the four additional analyses. The [experiment guide](experiments/README.md) maps the tables to the code and explains independent reruns, recorded measurements, and CallHome coverage.
 
 ## Contents
 

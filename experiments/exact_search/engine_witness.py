@@ -9,7 +9,7 @@ from types import SimpleNamespace
 
 REPO = Path(__file__).resolve().parents[2]
 if not (REPO / "code" / "engine_exact_hall.py").is_file():
-    raise RuntimeError("Install this directory under revision/exact_search in the PaCIR release.")
+    raise RuntimeError("Install this directory under experiments/exact_search in the PaCIR release.")
 sys.path.insert(0, str(REPO / "code"))
 from engine import Limited, Limits
 from engine_exact_hall import ExactHallQuery

@@ -1,13 +1,13 @@
-# Reproducing the revision results
+# Reproducing the four experiments
 
 Use Python 3.12 and the pinned requirements from the repository root.
 
 ```sh
 python -m pip install -r requirements.txt
-python -B revision/verify.py
+python -B experiments/verify.py
 ```
 
-The command checks the revision file hashes, runs all four modules and returns a nonzero exit status if a check fails. The original `code/verify.py` remains the entry point for the baseline evaluation. The modules below explain which values are recomputed from public inputs, which are reaggregated from recorded outputs, and where independent reruns are possible.
+The command checks the experiment file hashes, runs all four modules and returns a nonzero exit status if a check fails. The original `code/verify.py` remains the entry point for the baseline evaluation. The modules below explain which values are recomputed from public inputs, which are reaggregated from recorded outputs, and where independent reruns are possible.
 
 | Article / Supplement | Verification materials |
 | --- | --- |

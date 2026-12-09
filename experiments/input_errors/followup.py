@@ -11,7 +11,7 @@ from time import perf_counter
 
 
 def init(repo):
-    sys.path.insert(0, str(repo / "revision" / "input_errors"))
+    sys.path.insert(0, str(repo / "experiments" / "input_errors"))
     sys.path.insert(1, str(repo / "code"))
 
 
@@ -68,7 +68,7 @@ def main():
     if args.workers <= 0:
         parser.error("workers must be positive")
     started = perf_counter()
-    folder = repo / "revision" / "input_errors"
+    folder = repo / "experiments" / "input_errors"
     with gzip.open(repo / "data" / "inputs.json.gz", "rt", encoding="utf-8") as f:
         inputs = json.load(f)
     with gzip.open(folder / "public_runs.json.gz", "rt", encoding="utf-8") as f:

@@ -3,7 +3,7 @@
 From the repository root, with the Python 3.12 dependencies in `requirements.txt` installed, run:
 
 ```sh
-python -B revision/structural/verify.py
+python -B experiments/structural/verify.py
 ```
 
 The command reads the existing `code/` and `data/` release, prints two JSON summaries, and exits with an error on a failed check. It runs both solver versions on real public prefixes; allow several minutes on a laptop. Keep Python assertions enabled. The solver uses the existing Glucose 3 backend and the base engine's default limits and reductions.
