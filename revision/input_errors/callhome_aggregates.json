@@ -1,0 +1,205 @@
+{
+  "paired": [
+    {
+      "error": "false_different",
+      "reference_risky": false,
+      "clean": "SAFE",
+      "withheld": "DEFER",
+      "changed": "DEFER",
+      "count": 1
+    },
+    {
+      "error": "false_different",
+      "reference_risky": false,
+      "clean": "SAFE",
+      "withheld": "SAFE",
+      "changed": "SAFE",
+      "count": 27
+    },
+    {
+      "error": "false_different",
+      "reference_risky": true,
+      "clean": "ALERT",
+      "withheld": "ALERT",
+      "changed": "ALERT",
+      "count": 5
+    },
+    {
+      "error": "false_different",
+      "reference_risky": true,
+      "clean": "ALERT",
+      "withheld": "DEFER",
+      "changed": "DEFER",
+      "count": 3
+    },
+    {
+      "error": "false_different",
+      "reference_risky": true,
+      "clean": "ALERT",
+      "withheld": "DEFER",
+      "changed": "SAFE",
+      "count": 10
+    },
+    {
+      "error": "false_different",
+      "reference_risky": true,
+      "clean": "DEFER",
+      "withheld": "DEFER",
+      "changed": "DEFER",
+      "count": 2
+    },
+    {
+      "error": "false_different",
+      "reference_risky": true,
+      "clean": "DEFER",
+      "withheld": "DEFER",
+      "changed": "SAFE",
+      "count": 1
+    },
+    {
+      "error": "false_same",
+      "reference_risky": false,
+      "clean": "SAFE",
+      "withheld": "DEFER",
+      "changed": "ALERT",
+      "count": 2
+    },
+    {
+      "error": "false_same",
+      "reference_risky": false,
+      "clean": "SAFE",
+      "withheld": "SAFE",
+      "changed": "INCONSISTENT",
+      "count": 2
+    },
+    {
+      "error": "false_same",
+      "reference_risky": false,
+      "clean": "SAFE",
+      "withheld": "SAFE",
+      "changed": "SAFE",
+      "count": 18
+    },
+    {
+      "error": "false_same",
+      "reference_risky": true,
+      "clean": "ALERT",
+      "withheld": "ALERT",
+      "changed": "ALERT",
+      "count": 2
+    },
+    {
+      "error": "false_same",
+      "reference_risky": true,
+      "clean": "ALERT",
+      "withheld": "ALERT",
+      "changed": "INCONSISTENT",
+      "count": 2
+    },
+    {
+      "error": "omission",
+      "reference_risky": false,
+      "clean": "DEFER",
+      "withheld": null,
+      "changed": "DEFER",
+      "count": 1
+    },
+    {
+      "error": "omission",
+      "reference_risky": false,
+      "clean": "SAFE",
+      "withheld": null,
+      "changed": "ALERT",
+      "count": 3
+    },
+    {
+      "error": "omission",
+      "reference_risky": false,
+      "clean": "SAFE",
+      "withheld": null,
+      "changed": "DEFER",
+      "count": 4
+    },
+    {
+      "error": "omission",
+      "reference_risky": false,
+      "clean": "SAFE",
+      "withheld": null,
+      "changed": "SAFE",
+      "count": 42
+    },
+    {
+      "error": "omission",
+      "reference_risky": true,
+      "clean": "ALERT",
+      "withheld": null,
+      "changed": "ALERT",
+      "count": 4
+    },
+    {
+      "error": "omission",
+      "reference_risky": true,
+      "clean": "ALERT",
+      "withheld": null,
+      "changed": "INCONSISTENT",
+      "count": 9
+    },
+    {
+      "error": "omission",
+      "reference_risky": true,
+      "clean": "DEFER",
+      "withheld": null,
+      "changed": "ALERT",
+      "count": 1
+    }
+  ],
+  "followup": [
+    {
+      "error": "false_different",
+      "category": "complete_no_inconsistency",
+      "count": 49
+    },
+    {
+      "error": "false_same",
+      "category": "complete_no_inconsistency",
+      "count": 21
+    },
+    {
+      "error": "false_same",
+      "category": "inconsistent_at_exposure",
+      "count": 4
+    },
+    {
+      "error": "false_same",
+      "category": "inconsistent_later",
+      "count": 1
+    },
+    {
+      "error": "omission",
+      "category": "complete_no_inconsistency",
+      "count": 48
+    },
+    {
+      "error": "omission",
+      "category": "error_then_inconsistent",
+      "count": 1
+    },
+    {
+      "error": "omission",
+      "category": "inconsistent_at_exposure",
+      "count": 9
+    },
+    {
+      "error": "omission",
+      "category": "inconsistent_later",
+      "count": 6
+    }
+  ],
+  "planned_event_states": {
+    "ALERT": 243,
+    "DEFER": 168,
+    "INCONSISTENT": 41,
+    "SAFE": 742
+  },
+  "false_same_disjoint": 4
+}

@@ -20,6 +20,10 @@ python -B code/verify.py --output ../verification-results.json
 A successful run prints `PASS` and writes the verification results as JSON.
 Use `--core-only` for finite checks or `--records-only` for recorded results.
 
+## Revision experiments
+
+Run `python -B revision/verify.py` for the four additional analyses. The [revision guide](revision/README.md) maps the tables to the code and explains independent reruns, recorded measurements, and CallHome coverage.
+
 ## Contents
 
 | Path | Contents |
@@ -41,7 +45,7 @@ Use `--core-only` for finite checks or `--records-only` for recorded results.
 
 The verifier checks 9,261 finite reference inputs, 664 symbolic comparisons, two inspection-budget cases, and independent reference risk at 45,294 cue prefixes from the four included input domains. CallHome's 260 prefixes use recorded reference risk labels for aggregation, without recomputing them from inputs. Across all five domains, it recalculates decision rates, onsets, decision paths, ablation statistics, IRC linkage metrics, and cost aggregates and checks 312 reference entries. Timing measurements are read from the records.
 
-Dataset construction and experimental protocols are described in the manuscript and Supplementary Sections S1-S7.
+Dataset construction and experimental protocols are described in the manuscript and Supplementary Sections S1-S8.
 
 ## Data Format
 
