@@ -1,4 +1,4 @@
-"""Run the four experiment checks using the repository's pinned environment."""
+"""Run the experiment checks using the repository's pinned environment."""
 import hashlib
 import json
 from pathlib import Path
@@ -6,7 +6,11 @@ import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-MODULES = ("structural", "exact_search", "irc", "input_errors")
+MODULES = (
+    "structural", "exact_search", "irc", "input_errors", "continuation",
+    "probabilistic/fs", "probabilistic/bayes", "probabilistic",
+    "coverage", "coverage/independent",
+)
 
 
 def main():

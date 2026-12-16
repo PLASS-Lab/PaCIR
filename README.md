@@ -22,7 +22,15 @@ Use `--core-only` for finite checks or `--records-only` for recorded results.
 
 ## Additional experiments
 
-Run `python -B experiments/verify.py` for the four additional analyses. The [experiment guide](experiments/README.md) maps the tables to the code and explains independent reruns, recorded measurements, and CallHome coverage.
+Run `python -B experiments/verify.py` for the additional analyses. The [experiment guide](experiments/README.md) maps reported results to the code and distinguishes fresh computations from checks on archived predictions and measurements.
+
+| Supplement | How to reproduce the analysis |
+| --- | --- |
+| S7.7 and S8 | [IRC onset times and candidate omission](experiments/continuation/README.md) |
+| S9 | [FS+PF, Bayesian linkage, calibration and review ordering](experiments/probabilistic/README.md) |
+| S10 | [Joint errors, graded omission and evaluation-call exclusion](experiments/coverage/README.md) |
+
+The quick checks need no original text, model downloads or API calls. The optional full Bayesian particle replay uses a C# compiler. Neither restricted CallHome inputs nor their event-level probabilistic scores are distributed.
 
 ## Contents
 
@@ -45,7 +53,7 @@ Run `python -B experiments/verify.py` for the four additional analyses. The [exp
 
 The verifier checks 9,261 finite reference inputs, 664 symbolic comparisons, two inspection-budget cases, and independent reference risk at 45,294 cue prefixes from the four included input domains. CallHome's 260 prefixes use recorded reference risk labels for aggregation, without recomputing them from inputs. Across all five domains, it recalculates decision rates, onsets, decision paths, ablation statistics, IRC linkage metrics, and cost aggregates and checks 312 reference entries. Timing measurements are read from the records.
 
-Dataset construction and experimental protocols are described in the manuscript and Supplementary Sections S1-S8.
+Dataset construction and experimental protocols are described in the manuscript and Supplementary Sections S1–S10.
 
 ## Data Format
 

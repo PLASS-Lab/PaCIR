@@ -2,7 +2,11 @@
 
 ## Scope
 
-The root [MIT license](LICENSE) applies to PaCIR code in `code/`.
+The root [MIT license](LICENSE) applies to PaCIR code in `code/` and `experiments/`.
+The numerical records under `experiments/` follow the same source-specific
+terms as the corresponding original inputs. The added analyses use
+numerical derivatives and aggregate contributions for restricted data.
+No third-party transcripts or audio are included.
 Author-created documentation, numerical input transformations, and experimental results are licensed under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), attributed to
 Yeongseop Lee, ChanSung Jung, and Yunsik Son (2026). These results include

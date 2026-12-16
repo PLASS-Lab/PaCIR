@@ -1,0 +1,40 @@
+{
+  "eta": {
+    "0": {
+      "attack": 0.001,
+      "irc": 0.001,
+      "switchboard": 0.001,
+      "tab": 0.001
+    },
+    "1": {
+      "attack": 0.001,
+      "irc": 0.001,
+      "switchboard": 0.001,
+      "tab": 0.001
+    },
+    "2": {
+      "attack": 0.001,
+      "irc": 0.001,
+      "switchboard": 0.001,
+      "tab": 0.001
+    },
+    "3": {
+      "attack": 0.001,
+      "irc": 0.001,
+      "switchboard": 0.001,
+      "tab": 0.001
+    },
+    "4": {
+      "attack": 0.01,
+      "irc": 0.001,
+      "switchboard": 0.001,
+      "tab": 0.001
+    },
+    "5": {
+      "attack": 0.001,
+      "irc": 0.001,
+      "switchboard": 0.001,
+      "tab": 0.001
+    }
+  }
+}
